@@ -1,0 +1,4 @@
+#Sun Sep 21 18:22:04 CST 2025
+base.0=/Users/mac/Desktop/CoderCalendar/app/build/intermediates/dex/debugAndroidTest/mergeProjectDexDebugAndroidTest/0/classes.dex
+path.0=0/classes.dex
+renamed.0=classes.dex

@@ -1,0 +1,4 @@
+com.tkee.codercalendar.test.app-androidTest-0 /Users/mac/Desktop/CoderCalendar/app/build/generated/res/resValues/androidTest/debug
+com.tkee.codercalendar.test.app-mergeDebugAndroidTestResources-1 /Users/mac/Desktop/CoderCalendar/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/merged.dir
+com.tkee.codercalendar.test.app-mergeDebugAndroidTestResources-2 /Users/mac/Desktop/CoderCalendar/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/stripped.dir
+com.tkee.codercalendar.test.app-merged_res-3 /Users/mac/Desktop/CoderCalendar/app/build/intermediates/merged_res/debugAndroidTest
